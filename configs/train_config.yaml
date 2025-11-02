@@ -1,0 +1,35 @@
+# VAE Distillation Training Configuration
+
+# 数据
+cache_root: "Dataset/distill_cache"
+batch_size: 4
+num_workers: 4
+
+# 训练
+lr: 1.0e-4
+max_steps: 50000
+gradient_clip: 1.0
+ema_decay: 0.9999
+seed: 42
+
+# 损失权重（基于 REPA-E）
+reconstruction_weight: 1.0
+perceptual_weight: 1.0
+perceptual_loss: "lpips"
+kl_weight: 1.0e-6
+latent_weight: 0.5
+proj_coef: 0.5
+discriminator_weight: 0.1
+discriminator_start: 5000
+discriminator_factor: 1.0
+
+# 日志和保存
+output_dir: "outputs"
+log_interval: 50
+save_interval: 5000
+
+# Accelerate
+mixed_precision: "fp16"
+
+
+

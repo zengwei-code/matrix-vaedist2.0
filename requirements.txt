@@ -1,0 +1,33 @@
+# VAE Distillation Requirements
+
+# Core dependencies
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+
+# Diffusers for teacher VAE
+diffusers>=0.30.0
+transformers>=4.36.0
+
+# Training
+accelerate>=0.24.0
+tqdm>=4.66.0
+
+# Losses
+lpips>=0.1.4
+timm>=0.9.0
+einops>=0.7.0
+
+# Evaluation
+torchmetrics>=1.2.0
+
+# Data processing
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Optional
+tensorboard
+wandb
+
+
+
